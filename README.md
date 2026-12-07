@@ -1,5 +1,9 @@
 # Projeto de Análise Preditiva: Estimativa de Aluguel Residencial (POF 2017-2018)
 
+**Resultado.** Com as características do domicílio, uma regressão linear com seleção de variáveis explica 57% da variação do aluguel estimado nos dados de teste (R² de 0,57). Na versão por faixas, uma árvore de decisão acerta 45% dos domicílios em cinco faixas de aluguel, contra 25% de quem apostasse sempre na faixa mais comum.
+
+**Limite.** A árvore distingue bem os extremos (F1 de 0,60 em "Muito Baixo" e de 0,58 em "Muito Alto"), mas não acerta nenhum domicílio da faixa "Médio". Os testes usam 30% da base, 13.895 domicílios.
+
 ## 1. Visão Geral do Projeto
 
 Este projeto de Ciência de Dados tem como objetivo principal desenvolver modelos preditivos para estimar o **Valor do Aluguel Estimado** de domicílios, utilizando dados da **Pesquisa de Orçamentos Familiares (POF) 2017-2018** do Instituto Brasileiro de Geografia e Estatística (IBGE).
